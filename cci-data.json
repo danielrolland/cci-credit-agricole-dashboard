@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T13:31:26+01:00",
+  "generated_at": "2026-12-18T18:51:50+01:00",
   "rows": [
     {
       "Caisse régionale": "Alpes Provence",
       "Ticker": "CRAP.PA",
-      "Cours (€)": 107.52,
+      "Cours (€)": 108.0,
       "Capitaux propres / titre (€)": 540.238,
       "Capitaux propres totaux (M€)": 3875.126,
-      "Ratio P/B": 0.1990234,
-      "Décote (%)": 80.09766,
+      "Ratio P/B": 0.19991189,
+      "Décote (%)": 80.00881100000001,
       "CCI cotés": 667062,
-      "Capi. CCI (M€)": 798.893248,
+      "Capi. CCI (M€)": 802.459776,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Atlantique Vendée",
@@ -25,59 +25,59 @@
       "CCI cotés": 1198982,
       "Capi. CCI (M€)": 815.554752,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Brie Picardie",
       "Ticker": "CRBP2.PA",
-      "Cours (€)": 30.1,
+      "Cours (€)": 29.96,
       "Capitaux propres / titre (€)": 116.458,
       "Capitaux propres totaux (M€)": 6003.331,
-      "Ratio P/B": 0.25846228,
-      "Décote (%)": 74.15377199999999,
+      "Ratio P/B": 0.2572601,
+      "Décote (%)": 74.27399,
       "CCI cotés": 14695805,
-      "Capi. CCI (M€)": 1604.552576,
+      "Capi. CCI (M€)": 1597.089408,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Ille-et-Vilaine",
       "Ticker": "CIV.PA",
-      "Cours (€)": 88.74,
+      "Cours (€)": 89.0,
       "Capitaux propres / titre (€)": 468.698,
       "Capitaux propres totaux (M€)": 2709.298,
-      "Ratio P/B": 0.189333,
-      "Décote (%)": 81.0667,
+      "Ratio P/B": 0.18988773,
+      "Décote (%)": 81.01122699999999,
       "CCI cotés": 2212376,
-      "Capi. CCI (M€)": 535.691584,
+      "Capi. CCI (M€)": 537.26112,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Languedoc",
       "Ticker": "CRLA.PA",
-      "Cours (€)": 64.09,
+      "Cours (€)": 64.01,
       "Capitaux propres / titre (€)": 317.728,
       "Capitaux propres totaux (M€)": 6042.177,
-      "Ratio P/B": 0.20171341,
-      "Décote (%)": 79.828659,
+      "Ratio P/B": 0.20146164,
+      "Décote (%)": 79.853836,
       "CCI cotés": 1750620,
-      "Capi. CCI (M€)": 1263.727104,
+      "Capi. CCI (M€)": 1262.14976,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Loire Haute-Loire",
       "Ticker": "CRLO.PA",
-      "Cours (€)": 82.0,
+      "Cours (€)": 82.99,
       "Capitaux propres / titre (€)": 390.871,
       "Capitaux propres totaux (M€)": 3057.432,
-      "Ratio P/B": 0.20978788,
-      "Décote (%)": 79.02121199999999,
+      "Ratio P/B": 0.21232069,
+      "Décote (%)": 78.767931,
       "CCI cotés": 953443,
-      "Capi. CCI (M€)": 657.681088,
+      "Capi. CCI (M€)": 665.621376,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Morbihan",
@@ -90,85 +90,85 @@
       "CCI cotés": 1558720,
       "Capi. CCI (M€)": 473.968576,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Nord de France",
       "Ticker": "CNDF.PA",
-      "Cours (€)": 24.09,
+      "Cours (€)": 24.175,
       "Capitaux propres / titre (€)": 113.766,
       "Capitaux propres totaux (M€)": 6285.064,
-      "Ratio P/B": 0.21175043,
-      "Décote (%)": 78.82495700000001,
+      "Ratio P/B": 0.21249758,
+      "Décote (%)": 78.750242,
       "CCI cotés": 15012123,
-      "Capi. CCI (M€)": 1384.598912,
+      "Capi. CCI (M€)": 1389.484416,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Normandie-Seine",
       "Ticker": "CCN.PA",
-      "Cours (€)": 110.0,
+      "Cours (€)": 111.6,
       "Capitaux propres / titre (€)": 585.783,
       "Capitaux propres totaux (M€)": 3399.896,
-      "Ratio P/B": 0.18778284,
-      "Décote (%)": 81.221716,
+      "Ratio P/B": 0.19051422,
+      "Décote (%)": 80.948578,
       "CCI cotés": 3488241,
-      "Capi. CCI (M€)": 665.067904,
+      "Capi. CCI (M€)": 674.741632,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Paris Île-de-France",
       "Ticker": "CAF.PA",
-      "Cours (€)": 84.95,
+      "Cours (€)": 84.92,
       "Capitaux propres / titre (€)": 332.317,
       "Capitaux propres totaux (M€)": 8943.751,
-      "Ratio P/B": 0.25562942,
-      "Décote (%)": 74.43705800000001,
+      "Ratio P/B": 0.25553915,
+      "Décote (%)": 74.44608500000001,
       "CCI cotés": 7923079,
-      "Capi. CCI (M€)": 2360.444416,
+      "Capi. CCI (M€)": 2359.61088,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Sud Rhône Alpes",
       "Ticker": "CRSU.PA",
-      "Cours (€)": 164.02,
+      "Cours (€)": 165.0,
       "Capitaux propres / titre (€)": 847.173,
       "Capitaux propres totaux (M€)": 3744.269,
-      "Ratio P/B": 0.19360864,
-      "Décote (%)": 80.639136,
+      "Ratio P/B": 0.19476542,
+      "Décote (%)": 80.523458,
       "CCI cotés": 583626,
-      "Capi. CCI (M€)": 742.349312,
+      "Capi. CCI (M€)": 746.784704,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Toulouse 31",
       "Ticker": "CAT31.PA",
-      "Cours (€)": 90.42,
+      "Cours (€)": 90.62,
       "Capitaux propres / titre (€)": 508.344,
       "Capitaux propres totaux (M€)": 2249.311,
-      "Ratio P/B": 0.17787167,
-      "Décote (%)": 82.21283299999999,
+      "Ratio P/B": 0.17826512,
+      "Décote (%)": 82.17348799999999,
       "CCI cotés": 1313386,
-      "Capi. CCI (M€)": 118.75636,
+      "Capi. CCI (M€)": 119.01904,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     },
     {
       "Caisse régionale": "Touraine Poitou",
       "Ticker": "CRTO.PA",
-      "Cours (€)": 91.99,
+      "Cours (€)": 91.76,
       "Capitaux propres / titre (€)": 516.961,
       "Capitaux propres totaux (M€)": 3126.861,
-      "Ratio P/B": 0.17794378,
-      "Décote (%)": 82.205622,
+      "Ratio P/B": 0.17749889,
+      "Décote (%)": 82.250111,
       "CCI cotés": 1003397,
-      "Capi. CCI (M€)": 574.677952,
+      "Capi. CCI (M€)": 573.241152,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-18T13:31:26+01:00"
+      "Mis à jour": "2026-12-18T18:51:50+01:00"
     }
   ],
   "stale_tickers": [],
