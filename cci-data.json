@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:41:35+01:00",
+  "generated_at": "2026-12-24T20:55:41+01:00",
   "rows": [
     {
       "Caisse régionale": "Alpes Provence",
@@ -12,7 +12,7 @@
       "CCI cotés": 667062,
       "Capi. CCI (M€)": 817.17152,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Atlantique Vendée",
@@ -25,7 +25,7 @@
       "CCI cotés": 1198982,
       "Capi. CCI (M€)": 819.245056,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Brie Picardie",
@@ -38,7 +38,7 @@
       "CCI cotés": 14695805,
       "Capi. CCI (M€)": 1666.38912,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Ille-et-Vilaine",
@@ -51,7 +51,7 @@
       "CCI cotés": 2212376,
       "Capi. CCI (M€)": 537.44224,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Languedoc",
@@ -64,7 +64,7 @@
       "CCI cotés": 1750620,
       "Capi. CCI (M€)": 1222.51648,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Loire Haute-Loire",
@@ -77,7 +77,7 @@
       "CCI cotés": 953443,
       "Capi. CCI (M€)": 648.056512,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Morbihan",
@@ -90,7 +90,7 @@
       "CCI cotés": 1558720,
       "Capi. CCI (M€)": 484.97888,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Nord de France",
@@ -103,7 +103,7 @@
       "CCI cotés": 15012123,
       "Capi. CCI (M€)": 1457.30624,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Normandie-Seine",
@@ -116,7 +116,7 @@
       "CCI cotés": 3488241,
       "Capi. CCI (M€)": 683.206144,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Paris Île-de-France",
@@ -129,7 +129,7 @@
       "CCI cotés": 7923079,
       "Capi. CCI (M€)": 2550.502656,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Sud Rhône Alpes",
@@ -142,7 +142,7 @@
       "CCI cotés": 583626,
       "Capi. CCI (M€)": 748.866688,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Toulouse 31",
@@ -155,7 +155,7 @@
       "CCI cotés": 1313386,
       "Capi. CCI (M€)": 125.42836,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     },
     {
       "Caisse régionale": "Touraine Poitou",
@@ -168,7 +168,7 @@
       "CCI cotés": 1000497,
       "Capi. CCI (M€)": 580.717952,
       "Dernier bilan": "2025-12-31",
-      "Mis à jour": "2026-12-24T14:41:35+01:00"
+      "Mis à jour": "2026-12-24T20:55:41+01:00"
     }
   ],
   "stale_tickers": [],
